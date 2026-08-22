@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: ekart
-          image: vamshi567/my-project # Image that will be used to containers in the cluster
+          image: vamshi567/my-project:IMAGE_TAG # Image that will be used to containers in the cluster
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8070 # The port that the container is running on in the cluster
